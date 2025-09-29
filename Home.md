@@ -1,8 +1,3 @@
-Welcome to the Kinexus wiki!
-
-
-- [Choices, Conditions & Variables](https://github.com/tin2tin/Kinexus/wiki/Choices,-Conditions-&-Variables)
-
 # Welcome to the Kinexus Wiki!
 
 Kinexus is a powerful, browser-based studio for creating choice-driven, interactive stories, often known as "Choose Your Own Adventure" (CYOA) games. It runs entirely in your browser as a single HTML file, using modern web APIs to save projects directly to your computer.
