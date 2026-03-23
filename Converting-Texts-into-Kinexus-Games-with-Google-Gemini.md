@@ -69,47 +69,187 @@ Here is the exact JSON template you must use as your output format. Study the st
 ```json
 {
   "meta": {
-    "title": "Your Story Title",
+    "title": "Template",
     "startSceneId": "start",
-    "creatorName": "AI Generator",
+    "creatorName": "",
     "aboutText": "",
-    "variables":[
-      "visited_scene_Left",
-      "visited_scene_Right"
-    ],
-    "layout": "layout-panel-bottom",
+    "aiApiKey": "",
+    "variables": [],
     "styles": {
       "--bg-color": "#212529",
       "--text-color": "#f8f9fa",
       "--btn-color": "rgba(108, 117, 125, 1)",
       "--btn-text-color": "#ffffff",
+      "--btn-hover-color": "rgba(90, 98, 104, 1)",
+      "--font-family": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+      "--font-size": "16px",
+      "--padding": "30px",
+      "--screen-bg-image": "",
+      "--container-bg-color": "rgba(0,0,0,0.15)",
+      "--container-effect": "shadow",
+      "--container-outline-color": "#FFFFFF",
+      "--music-path": "",
+      "--music-volume": "0.4",
+      "--ambience-volume": "0.4",
+      "--speech-volume": "0.4",
+      "--video-volume": "1.0",
+      "--typewriter-effect": "on",
+      "--cinematic-pacing-default": "off",
+      "--cinematic-triggers": "both",
       "--advanced-features": "off"
-    }
+    },
+    "layout": "layout-panel-bottom",
+    "currentSceneId": "start"
   },
   "scenes": {
     "start": {
       "id": "start",
-      "text": "The story begins here.",
+      "text": "Start here.",
       "image": "",
-      "imagePrompt": "Low angle shot, John (male, 30s, rugged face, short brown hair, piercing blue eyes, wearing a faded green canvas jacket and dark jeans) standing in a desolate ruined city street, overgrown with neon-blue glowing vines, cinematic lighting, twilight, highly detailed, 8k --ar 16:9",
-      "choices":[
+      "imagePrompt": "",
+      "videoLoop": true,
+      "videoMuted": true,
+      "ambienceSound": "",
+      "ambienceLoop": true,
+      "speechSound": "",
+      "speechLoop": false,
+      "cinematicModeOverride": "default",
+      "choices": [
         {
           "condition": null,
           "action": {
             "text": "Go Left",
             "target": "Left",
-            "set_variable": "visited_scene_Left",
-            "set_value": true
+            "set_variable": null,
+            "set_value": false
+          }
+        },
+        {
+          "condition": null,
+          "action": {
+            "text": "Go Right",
+            "target": "Right",
+            "set_variable": null,
+            "set_value": false
           }
         }
-      ]
+      ],
+      "visited": false,
+      "lastModified": 1767686629479,
+      "mediaType": "none",
+      "color": null,
+      "position": {
+        "x": 200,
+        "y": 50
+      }
     },
     "Left": {
       "id": "Left",
-      "text": "You went left.",
+      "text": "This is the new scene 'Left'.",
+      "choices": [
+        {
+          "condition": null,
+          "action": {
+            "text": "Continue",
+            "target": "Direction_Check",
+            "set_variable": null,
+            "set_value": false
+          }
+        }
+      ],
+      "position": {
+        "x": 1334.8181924819946,
+        "y": -251.0454330444336
+      },
+      "lastModified": 1767686659524,
+      "mediaType": "none",
+      "color": null,
+      "cinematicModeOverride": "default",
       "image": "",
-      "imagePrompt": "Over-the-shoulder shot, John (male, 30s, rugged face, short brown hair, piercing blue eyes, wearing a faded green canvas jacket and dark jeans) looking down a dark alleyway, mysterious shadows, volumetric fog, cinematic lighting, night time, digital painting style --ar 16:9",
-      "choices":[]
+      "imagePrompt": "",
+      "ambienceSound": "",
+      "ambienceLoop": true,
+      "speechSound": "",
+      "speechLoop": false,
+      "videoLoop": true,
+      "videoMuted": true
+    },
+    "Right": {
+      "id": "Right",
+      "text": "This is the new scene 'Right'.",
+      "choices": [
+        {
+          "condition": null,
+          "action": {
+            "text": "Continue",
+            "target": "Direction_Check",
+            "set_variable": null,
+            "set_value": false
+          }
+        }
+      ],
+      "position": {
+        "x": 1336.8181924819946,
+        "y": -256.0454330444336
+      },
+      "lastModified": 1767686669636,
+      "mediaType": "none",
+      "color": null,
+      "cinematicModeOverride": "default",
+      "image": "",
+      "imagePrompt": "",
+      "ambienceSound": "",
+      "ambienceLoop": true,
+      "speechSound": "",
+      "speechLoop": false,
+      "videoLoop": true,
+      "videoMuted": true
+    },
+    "Direction_Check": {
+      "id": "Direction_Check",
+      "text": "This is the new scene 'Direction_Check'.",
+      "choices": [
+        {
+          "condition": {
+            "variable": "visited_scene_Left",
+            "value": true
+          },
+          "action": {
+            "text": "You went left. Restart.",
+            "target": "start",
+            "set_variable": null,
+            "set_value": false
+          }
+        },
+        {
+          "condition": {
+            "variable": "visited_scene_Right",
+            "value": true
+          },
+          "action": {
+            "text": "You went right. Restart.",
+            "target": "start",
+            "set_variable": null,
+            "set_value": false
+          }
+        }
+      ],
+      "position": {
+        "x": 250,
+        "y": 100
+      },
+      "lastModified": 1767686699493,
+      "mediaType": "none",
+      "color": null,
+      "cinematicModeOverride": "default",
+      "image": "",
+      "imagePrompt": "",
+      "ambienceSound": "",
+      "ambienceLoop": true,
+      "speechSound": "",
+      "speechLoop": false,
+      "videoLoop": true,
+      "videoMuted": true
     }
   }
 }
