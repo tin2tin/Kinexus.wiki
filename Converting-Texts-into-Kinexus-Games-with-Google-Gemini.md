@@ -117,7 +117,22 @@ Here is the exact JSON template you must use as your output format. Study the st
 Acknowledge that you understand this format.
 
 ```
-## Step 3: Provide Your Story & Handle Context Limits
+
+## Step 3: Add a System Instructions Profile
+To the System Instructions, add a profile called "Writer", and add the following text to it:
+```text
+Always reply with the improved, complete and fully working game, do not optimize, minimize or remove code, unless requested. 
+
+Never use: "—" always use: "-" instead.
+
+- Search before creating anything new
+- No placeholder code - full implementations only
+- Run tests and fix failures before implementing
+``` 
+
+Ensure the writer profile is selected. 
+
+## Step 4: Provide Your Story & Handle Context Limits
 
 Now, paste your screenplay, short story, or text into Gemini and tell it to begin the conversion. 
 
