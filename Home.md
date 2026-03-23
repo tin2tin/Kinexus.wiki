@@ -22,6 +22,7 @@ If you're here to build a story, start with these pages.
     *   [[Styling Your Game]]
     *   [[Batch Image Generation]]
     *   [[Exporting and Sharing Your Project]]
+    *   [[Converting-Texts-into-Kinexus-Games-with-Google-Gemini]]
 
 ## For Developers
 
