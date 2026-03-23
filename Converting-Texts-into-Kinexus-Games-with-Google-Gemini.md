@@ -286,7 +286,7 @@ Because Gemini is generating a complex JSON file, it might hit its output token 
 
 1. **Clean the Output:** Paste Gemini's response into a code editor (like VS Code or Notepad). Remove any conversational text (e.g., *"Here is your JSON..."*) and delete the markdown ticks (` ```json ` at the top and ` ``` ` at the bottom).
 2. **Save:** Create a folder for your game. Save the text file inside as `story.json`. *(Ensure it is not saved as story.json.txt).*
-3. **Load:** Open Google Chrome, launch Kinexus, and open your `story.json` file.
+3. **Load:** Open Google Chrome, launch Kinexus, and open your `story.json` file. If it fails to load, hit: ctrl+alt+d - this will start debug mode, then import the folder containing the story.json file. Copy/paste the error message in the end into Gemini, and let it fix the error. 
 4. **Generate Images:** 
     * Go to the **Style** tab and turn on **Advanced Features**.
     * Get your free API token from Pollinations (via the *Get API Tokens* button) and paste it at the bottom.
